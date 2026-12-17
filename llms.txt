@@ -1,0 +1,9 @@
+# UnlimitedBD Media Approval Gate
+
+> Bind explicit full-video and full-audio review attestations to the exact media digest and revision before allowing a release plan.
+
+- [README](README.md): usage, example and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): offline audit function.
+
+Evaluates supplied evidence only; does not authenticate reviewers, verify viewing, sign attestations or contact any service.

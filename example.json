@@ -1,0 +1,16 @@
+{
+  "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "revision": 2,
+  "review": {
+    "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "revision": 2,
+    "video_complete": true,
+    "audio_complete": true,
+    "approved": true
+  },
+  "checks": {
+    "rights": true,
+    "technical": true
+  },
+  "correction_open": false
+}
